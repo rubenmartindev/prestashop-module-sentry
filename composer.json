@@ -12,7 +12,11 @@
   "require": {
     "php": ">=5.6",
     "prestashop/module-lib-service-container": "^2.0",
-    "rubenmartindev/prestashop-module-installer": "^2.1"
+    "rubenmartindev/prestashop-module-installer": "^2.1",
+    "symfony/config": "^3.4",
+    "symfony/dependency-injection": "^3.4",
+    "symfony/expression-language": "^3.4",
+    "symfony/yaml": "^3.4"
   },
   "autoload": {
     "psr-4": {
