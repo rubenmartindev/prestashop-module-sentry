@@ -1,0 +1,11 @@
+services:
+  _defaults:
+    autowire: true
+    autoconfigure: true
+    public: true
+
+  RubenMartinDevSentry:
+    class: RubenMartinDevSentry
+    factory: [Module, getInstanceByName]
+    arguments:
+      $module_name: rubenmartindevsentry
