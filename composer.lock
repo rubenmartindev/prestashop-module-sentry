@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "36056a78deb694d3afc523d24fd505eb",
+    "content-hash": "fdc1652db9167b469634cf2bfd448220",
     "packages": [
         {
             "name": "prestashop/module-lib-cache-directory-provider",
@@ -110,20 +110,202 @@
                 "source": "https://github.com/PrestaShopCorp/module-lib-service-container/tree/v2.0"
             },
             "time": "2022-06-20T08:30:47+00:00"
+        },
+        {
+            "name": "rubenmartindev/prestashop-module-installer",
+            "version": "v2.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/rubenmartindev/prestashop-module-installer.git",
+                "reference": "3d9055a02b92d31db9d076cffac3b6b9e3e2c099"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/rubenmartindev/prestashop-module-installer/zipball/3d9055a02b92d31db9d076cffac3b6b9e3e2c099",
+                "reference": "3d9055a02b92d31db9d076cffac3b6b9e3e2c099",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=5.6.0",
+                "rubenmartindev/prestashop-version-checker": "^1.1",
+                "symfony/options-resolver": "^3.4 || ^4.4 || ^5.4 || ^6.4"
+            },
+            "require-dev": {
+                "dealerdirect/phpcodesniffer-composer-installer": "^1.2",
+                "mikey179/vfsstream": "^1.6",
+                "phpcompatibility/php-compatibility": "^9.3",
+                "phpunit/phpunit": "^5.7",
+                "squizlabs/php_codesniffer": "^3.13",
+                "symfony/var-dumper": "^3.4"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "RubenMartinDev\\PrestaShopModuleInstaller\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Rubén Martín",
+                    "email": "hola@rubenmartin.dev"
+                }
+            ],
+            "description": "Install and uninstall helpers for PrestaShop modules (hooks, configuration, database and tabs)",
+            "keywords": [
+                "configuration",
+                "database",
+                "hooks",
+                "install",
+                "modules",
+                "prestashop",
+                "tabs",
+                "uninstall"
+            ],
+            "support": {
+                "issues": "https://github.com/rubenmartindev/prestashop-module-installer/issues",
+                "source": "https://github.com/rubenmartindev/prestashop-module-installer/tree/v2.1.0"
+            },
+            "time": "2026-09-05T19:37:35+00:00"
+        },
+        {
+            "name": "rubenmartindev/prestashop-version-checker",
+            "version": "v1.1.1",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/rubenmartindev/prestashop-version-checker.git",
+                "reference": "6beb31a363a04cc1835529cd97f6c9ba23de4c7e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/rubenmartindev/prestashop-version-checker/zipball/6beb31a363a04cc1835529cd97f6c9ba23de4c7e",
+                "reference": "6beb31a363a04cc1835529cd97f6c9ba23de4c7e",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=5.6.0"
+            },
+            "require-dev": {
+                "dealerdirect/phpcodesniffer-composer-installer": "^1.2",
+                "phpcompatibility/php-compatibility": "^9.3",
+                "phpunit/phpunit": "^5.7",
+                "squizlabs/php_codesniffer": "^3.13"
+            },
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "src/functions.php"
+                ],
+                "psr-4": {
+                    "RubenMartinDev\\PrestaShopVersionChecker\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Rubén Martín",
+                    "email": "hola@rubenmartin.dev"
+                }
+            ],
+            "description": "A lightweight library to check and compare PrestaShop versions with a fluent API",
+            "keywords": [
+                "checker",
+                "compare",
+                "prestashop",
+                "semver",
+                "version"
+            ],
+            "support": {
+                "issues": "https://github.com/rubenmartindev/prestashop-version-checker/issues",
+                "source": "https://github.com/rubenmartindev/prestashop-version-checker/tree/v1.1.1"
+            },
+            "time": "2026-05-31T10:05:22+00:00"
+        },
+        {
+            "name": "symfony/options-resolver",
+            "version": "v3.4.47",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/symfony/options-resolver.git",
+                "reference": "c7efc97a47b2ebaabc19d5b6c6b50f5c37c92744"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/symfony/options-resolver/zipball/c7efc97a47b2ebaabc19d5b6c6b50f5c37c92744",
+                "reference": "c7efc97a47b2ebaabc19d5b6c6b50f5c37c92744",
+                "shasum": ""
+            },
+            "require": {
+                "php": "^5.5.9|>=7.0.8"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Symfony\\Component\\OptionsResolver\\": ""
+                },
+                "exclude-from-classmap": [
+                    "/Tests/"
+                ]
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Fabien Potencier",
+                    "email": "fabien@symfony.com"
+                },
+                {
+                    "name": "Symfony Community",
+                    "homepage": "https://symfony.com/contributors"
+                }
+            ],
+            "description": "Symfony OptionsResolver Component",
+            "homepage": "https://symfony.com",
+            "keywords": [
+                "config",
+                "configuration",
+                "options"
+            ],
+            "support": {
+                "source": "https://github.com/symfony/options-resolver/tree/v3.4.47"
+            },
+            "funding": [
+                {
+                    "url": "https://symfony.com/sponsor",
+                    "type": "custom"
+                },
+                {
+                    "url": "https://github.com/fabpot",
+                    "type": "github"
+                },
+                {
+                    "url": "https://tidelift.com/funding/github/packagist/symfony/symfony",
+                    "type": "tidelift"
+                }
+            ],
+            "time": "2020-10-24T10:57:07+00:00"
         }
     ],
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
         "php": ">=5.6"
     },
-    "platform-dev": [],
+    "platform-dev": {},
     "platform-overrides": {
         "php": "5.6"
     },
-    "plugin-api-version": "2.2.0"
+    "plugin-api-version": "2.9.0"
 }
