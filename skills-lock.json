@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "skills": {
+    "prestashop-module-installer": {
+      "source": "rubenmartindev/prestashop-module-installer",
+      "sourceType": "github",
+      "skillPath": ".agents/skills/prestashop-module-installer/SKILL.md",
+      "computedHash": "4c69f2703a5c896842322032ad359bcbc7b7d72ebc1f178f7646006bbb6f0c78"
+    }
+  }
+}
