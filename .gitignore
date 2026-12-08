@@ -1,5 +1,4 @@
-.env*
-!.env.dist
+.env.*.local
 composer.override.yml
 composer.override.yaml
 
